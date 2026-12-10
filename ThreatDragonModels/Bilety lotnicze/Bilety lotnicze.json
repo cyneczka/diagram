@@ -79,7 +79,13 @@
             "target": {
               "x": 1040,
               "y": 710
-            }
+            },
+            "vertices": [
+              {
+                "x": 1030,
+                "y": 310
+              }
+            ]
           },
           {
             "position": {
@@ -1415,6 +1421,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 1
   }
 }
