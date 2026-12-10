@@ -313,13 +313,6 @@
               "hasOpenThreats": false,
               "providesAuthentication": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -342,7 +335,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Uruchomienie strony \ni logowanie",
+              "name": "Uruchomienie aplikacji \ni logowanie",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -356,7 +349,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Uruchomienie strony \ni logowanie"
+              "Uruchomienie aplikacji \ni logowanie"
             ],
             "id": "32829556-478a-43f9-8e93-111edf9b81a3",
             "source": {
