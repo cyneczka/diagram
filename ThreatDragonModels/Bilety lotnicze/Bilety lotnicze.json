@@ -751,8 +751,8 @@
             ],
             "id": "a0b15704-9507-495c-8a1e-47f49f1f74fe",
             "source": {
-              "x": 1168,
-              "y": 240
+              "cell": "0035e8f1-93aa-4b92-82b9-ba91f7dd8e14",
+              "port": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
             },
             "target": {
               "cell": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
@@ -760,8 +760,8 @@
             },
             "vertices": [
               {
-                "x": 940,
-                "y": 350
+                "x": 930,
+                "y": 210
               }
             ]
           },
@@ -1349,6 +1349,62 @@
               "providesAuthentication": false,
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 20,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "wysłanie biletu i potwierdzenia ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "wysłanie biletu i potwierdzenia "
+            ],
+            "id": "ceb7c147-1fef-47cf-b01f-485426bb57f2",
+            "source": {
+              "x": 880,
+              "y": 210
+            },
+            "target": {
+              "cell": "cc6af40f-0ca0-4dd8-9e86-e94e70c05bd6",
+              "port": "bf75be15-eb1b-4bb7-8dc2-d35828d89721"
+            },
+            "vertices": [
+              {
+                "x": 880,
+                "y": 490
+              },
+              {
+                "x": 100,
+                "y": 520
+              }
+            ]
           }
         ]
       }
