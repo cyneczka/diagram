@@ -39,19 +39,47 @@
             ],
             "id": "ce8041d3-814b-4891-8638-6bdc601ba139",
             "source": {
-              "x": 140,
-              "y": 20
+              "x": 280,
+              "y": 10
             },
             "target": {
-              "x": 140,
-              "y": 450
+              "x": 280,
+              "y": 440
             },
             "vertices": [
               {
-                "x": 140,
-                "y": 510
+                "x": 280,
+                "y": 500
               }
             ]
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Strefa zaufania",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Strefa zaufania"
+            ],
+            "id": "5f00a820-09cf-4398-ae3f-1a3bcebc10bf",
+            "source": {
+              "x": 1007,
+              "y": 0
+            },
+            "target": {
+              "x": 1010,
+              "y": 540
+            }
           },
           {
             "position": {
@@ -59,12 +87,12 @@
               "y": 170
             },
             "size": {
-              "width": 112.5,
+              "width": 110,
               "height": 60
             },
             "attrs": {
               "text": {
-                "text": "klient/pasażer"
+                "text": "użytkownik\n(klient/pasażer)"
               },
               "body": {
                 "stroke": "#333333",
@@ -160,7 +188,7 @@
             "id": "cc6af40f-0ca0-4dd8-9e86-e94e70c05bd6",
             "data": {
               "type": "tm.Actor",
-              "name": "klient/pasażer",
+              "name": "użytkownik\n(klient/pasażer)",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -173,7 +201,7 @@
           {
             "position": {
               "x": 320,
-              "y": 90.0000000000004
+              "y": 170
             },
             "size": {
               "width": 90,
@@ -181,7 +209,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Frontend"
+                "text": "Frontend\n(strona www)"
               },
               "body": {
                 "stroke": "#333333",
@@ -191,6 +219,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -274,10 +303,9 @@
               ]
             },
             "id": "75b0a8fc-00cf-4ac1-a3ac-4ca0cf0eb963",
-            "zIndex": 2,
             "data": {
               "type": "tm.Actor",
-              "name": "Frontend",
+              "name": "Frontend\n(strona www)",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
@@ -307,7 +335,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "zapis rezerwacji i płatności",
+              "name": "Uruchomienie strony \ni logowanie",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -321,21 +349,124 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "zapis rezerwacji i płatności"
+              "Uruchomienie strony \ni logowanie"
             ],
-            "id": "f14dd252-d17d-4cc5-b9ef-4aba202c9f3f",
+            "id": "32829556-478a-43f9-8e93-111edf9b81a3",
             "source": {
-              "x": 770,
+              "x": 120,
+              "y": 200
+            },
+            "target": {
+              "cell": "75b0a8fc-00cf-4ac1-a3ac-4ca0cf0eb963",
+              "port": "0d77adac-defa-43df-90eb-0c6d35756e78"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "wyszukiwanie lotu\n(trasa, data)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "wyszukiwanie lotu\n(trasa, data)"
+            ],
+            "id": "e2376f45-06aa-464a-b36b-14ac63999bc1",
+            "source": {
+              "x": 410,
+              "y": 170
+            },
+            "target": {
+              "cell": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
+              "port": "0d77adac-defa-43df-90eb-0c6d35756e78"
+            },
+            "vertices": [
+              {
+                "x": 480,
+                "y": 170
+              },
+              {
+                "x": 520,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "prezentacja lotów",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "prezentacja lotów"
+            ],
+            "id": "32ac9d6e-15f1-4c7e-8831-351c6ed76819",
+            "source": {
+              "x": 560,
               "y": 230
             },
             "target": {
-              "cell": "995377dc-213d-4c2a-a8de-dc519e46f43f",
+              "cell": "75b0a8fc-00cf-4ac1-a3ac-4ca0cf0eb963",
               "port": "7374fd6e-848e-4bad-b70e-df8664870673"
             },
             "vertices": [
               {
-                "x": 730,
-                "y": 290
+                "x": 470,
+                "y": 230
               }
             ]
           },
@@ -359,7 +490,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "zapytanie o dostępne loty ",
+              "name": "Autoryzacja \npłatności",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -373,72 +504,20 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "zapytanie o dostępne loty "
+              "Autoryzacja \npłatności"
             ],
-            "id": "beed0a97-38b5-4701-bd6f-9072317816fd",
+            "id": "0c122fe9-3156-409b-b99a-ca2d934e4137",
             "source": {
-              "x": 800,
-              "y": 30
+              "x": 1233,
+              "y": 180
             },
             "target": {
-              "x": 707,
-              "y": 155
+              "cell": "41dff78f-993a-4825-9551-662ef9fc6878",
+              "port": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
             },
             "vertices": [
               {
-                "x": 680,
-                "y": 55
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "wyniki wyszukiwania",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "wyniki wyszukiwania"
-            ],
-            "id": "2c1bdebd-f657-4ab1-bdbd-587caaffc052",
-            "source": {
-              "cell": "2584aa0f-a9c9-4908-9f56-231d62f558c6",
-              "port": "69ae09ab-8d52-48d0-8779-07b5439a8c5c"
-            },
-            "target": {
-              "cell": "9cce6cb8-f1a8-4f1d-845e-1fa9acb42c35",
-              "port": "7374fd6e-848e-4bad-b70e-df8664870673"
-            },
-            "vertices": [
-              {
-                "x": 926,
+                "x": 1300,
                 "y": 180
               }
             ]
@@ -463,7 +542,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "dane rezerwacji, \ndane pasażera",
+              "name": "Wynik autoryzacji\n(akceptacja/odmowa)",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -477,383 +556,219 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "dane rezerwacji, \ndane pasażera"
+              "Wynik autoryzacji\n(akceptacja/odmowa)"
             ],
-            "id": "de890767-17d8-47ad-9714-282f93e9b3a7",
+            "id": "74ad33d6-6d45-4827-85b3-d3ccab657003",
             "source": {
-              "cell": "75b0a8fc-00cf-4ac1-a3ac-4ca0cf0eb963",
-              "port": "7374fd6e-848e-4bad-b70e-df8664870673"
+              "x": 1366,
+              "y": 240
             },
             "target": {
-              "x": 610,
-              "y": 120
+              "cell": "0035e8f1-93aa-4b92-82b9-ba91f7dd8e14",
+              "port": "5fe4e609-e6c8-4bd6-9719-1cc46bd8ccc6"
             },
             "vertices": [
               {
-                "x": 540,
-                "y": 120
-              },
+                "x": 1300,
+                "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              ""
+            ],
+            "id": "04d88d9f-691a-4fbe-a1bd-85ac773833b7",
+            "source": {
+              "x": 616,
+              "y": 348
+            },
+            "target": {
+              "cell": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
+              "port": "69ae09ab-8d52-48d0-8779-07b5439a8c5c"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "zapis rezerwacji\n(dane usera, rezerwacje)",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "zapis rezerwacji\n(dane usera, rezerwacje)"
+            ],
+            "id": "2b5dd931-c9ec-4b49-985d-17cf367ecba7",
+            "source": {
+              "x": 614,
+              "y": 230
+            },
+            "target": {
+              "cell": "f975e28e-e062-4abe-a238-788d6933c7d3",
+              "port": "dcfc1a1f-c89a-47e7-b983-0d30300cbe23"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "zapytanie o \ndostępne loty",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "zapytanie o \ndostępne loty"
+            ],
+            "id": "7b417239-8fba-40f5-b692-f46bb28a5729",
+            "source": {
+              "cell": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
+              "port": "7374fd6e-848e-4bad-b70e-df8664870673"
+            },
+            "target": {
+              "cell": "2c378ed3-21a2-4b2b-a2c2-5d27c8db2b45",
+              "port": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Potwierdzenie płatności",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Potwierdzenie płatności"
+            ],
+            "id": "a0b15704-9507-495c-8a1e-47f49f1f74fe",
+            "source": {
+              "x": 1168,
+              "y": 240
+            },
+            "target": {
+              "cell": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
+              "port": "7374fd6e-848e-4bad-b70e-df8664870673"
+            },
+            "vertices": [
               {
-                "x": 500,
-                "y": 120
+                "x": 940,
+                "y": 350
               }
             ]
           },
           {
             "position": {
-              "x": 610,
+              "x": 560,
               "y": 170
-            },
-            "size": {
-              "width": 112.5,
-              "height": 60
-            },
-            "attrs": {
-              "text": {
-                "text": "Serwer aplikacji"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "actor",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "0ab129af-7bac-4903-a6d6-8fdbe9f6bfbb"
-                },
-                {
-                  "group": "right",
-                  "id": "7374fd6e-848e-4bad-b70e-df8664870673"
-                },
-                {
-                  "group": "bottom",
-                  "id": "69ae09ab-8d52-48d0-8779-07b5439a8c5c"
-                },
-                {
-                  "group": "left",
-                  "id": "0d77adac-defa-43df-90eb-0c6d35756e78"
-                }
-              ]
-            },
-            "id": "9cce6cb8-f1a8-4f1d-845e-1fa9acb42c35",
-            "zIndex": 11,
-            "data": {
-              "type": "tm.Actor",
-              "name": "Serwer aplikacji",
-              "description": "",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "providesAuthentication": false,
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 462.5,
-              "y": 320.0000000000005
-            },
-            "size": {
-              "width": 170,
-              "height": 50
-            },
-            "attrs": {
-              "text": {
-                "text": "Baza danych \n(rezerwacje, klienci, płatności"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "actor",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "0ab129af-7bac-4903-a6d6-8fdbe9f6bfbb"
-                },
-                {
-                  "group": "right",
-                  "id": "7374fd6e-848e-4bad-b70e-df8664870673"
-                },
-                {
-                  "group": "bottom",
-                  "id": "69ae09ab-8d52-48d0-8779-07b5439a8c5c"
-                },
-                {
-                  "group": "left",
-                  "id": "0d77adac-defa-43df-90eb-0c6d35756e78"
-                }
-              ]
-            },
-            "id": "995377dc-213d-4c2a-a8de-dc519e46f43f",
-            "zIndex": 12,
-            "data": {
-              "type": "tm.Actor",
-              "name": "Baza danych \n(rezerwacje, klienci, płatności",
-              "description": "",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "providesAuthentication": false,
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 810,
-              "y": 20
-            },
-            "size": {
-              "width": 112.5,
-              "height": 60
-            },
-            "attrs": {
-              "text": {
-                "text": "system wyszukiwania\nlotów"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "actor",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "0ab129af-7bac-4903-a6d6-8fdbe9f6bfbb"
-                },
-                {
-                  "group": "right",
-                  "id": "7374fd6e-848e-4bad-b70e-df8664870673"
-                },
-                {
-                  "group": "bottom",
-                  "id": "69ae09ab-8d52-48d0-8779-07b5439a8c5c"
-                },
-                {
-                  "group": "left",
-                  "id": "0d77adac-defa-43df-90eb-0c6d35756e78"
-                }
-              ]
-            },
-            "id": "2584aa0f-a9c9-4908-9f56-231d62f558c6",
-            "zIndex": 13,
-            "data": {
-              "type": "tm.Actor",
-              "name": "system wyszukiwania\nlotów",
-              "description": "",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "providesAuthentication": false,
-              "threats": []
-            }
-          },
-          {
-            "position": {
-              "x": 320,
-              "y": 260.0000000000005
             },
             "size": {
               "width": 112.5,
@@ -871,6 +786,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 15,
             "ports": {
               "groups": {
                 "top": {
@@ -954,7 +870,6 @@
               ]
             },
             "id": "3b1f6d6a-e8f8-4984-aed1-63ef1d4b0a7e",
-            "zIndex": 15,
             "data": {
               "type": "tm.Actor",
               "name": "Backend",
@@ -968,51 +883,472 @@
             }
           },
           {
-            "shape": "flow",
+            "position": {
+              "x": 560,
+              "y": 348
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
             "attrs": {
-              "line": {
+              "text": {
+                "text": "baza danych\n(konta userów, rezerwacje, zamówienia)"
+              },
+              "body": {
                 "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
-            "width": 200,
-            "height": 100,
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dcfc1a1f-c89a-47e7-b983-0d30300cbe23"
+                },
+                {
+                  "group": "right",
+                  "id": "5fe4e609-e6c8-4bd6-9719-1cc46bd8ccc6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "89c3570f-c16c-4711-aa6c-d04ce9aedb30"
+                },
+                {
+                  "group": "left",
+                  "id": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
+                }
+              ]
+            },
+            "id": "f975e28e-e062-4abe-a238-788d6933c7d3",
             "zIndex": 16,
-            "connector": "smooth",
             "data": {
-              "type": "tm.Flow",
-              "name": "wyszukiwanie lotu, \nwybór połączenia",
+              "type": "tm.Actor",
+              "name": "baza danych\n(konta userów, rezerwacje, zamówienia)",
               "description": "",
-              "outOfScope": false,
               "isTrustBoundary": false,
+              "outOfScope": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 800,
+              "y": 60.000000000000085
             },
-            "labels": [
-              "wyszukiwanie lotu, \nwybór połączenia"
-            ],
-            "id": "95499f64-93ec-497c-acbf-ebb4c8f2fe61",
-            "source": {
-              "cell": "cc6af40f-0ca0-4dd8-9e86-e94e70c05bd6",
-              "port": "b3f75762-5be9-48d5-8848-30c4a667ae17"
+            "size": {
+              "width": 160,
+              "height": 80
             },
-            "target": {
-              "x": 300,
-              "y": 210
+            "attrs": {
+              "text": {
+                "text": "System linii lotniczych\n(dostępność lotów, ceny,\n rezerwacje)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
             },
-            "vertices": []
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dcfc1a1f-c89a-47e7-b983-0d30300cbe23"
+                },
+                {
+                  "group": "right",
+                  "id": "5fe4e609-e6c8-4bd6-9719-1cc46bd8ccc6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "89c3570f-c16c-4711-aa6c-d04ce9aedb30"
+                },
+                {
+                  "group": "left",
+                  "id": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
+                }
+              ]
+            },
+            "id": "2c378ed3-21a2-4b2b-a2c2-5d27c8db2b45",
+            "zIndex": 17,
+            "data": {
+              "type": "tm.Actor",
+              "name": "System linii lotniczych\n(dostępność lotów, ceny,\n rezerwacje)",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1120,
+              "y": 180
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Bramka \npłatnicza"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dcfc1a1f-c89a-47e7-b983-0d30300cbe23"
+                },
+                {
+                  "group": "right",
+                  "id": "5fe4e609-e6c8-4bd6-9719-1cc46bd8ccc6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "89c3570f-c16c-4711-aa6c-d04ce9aedb30"
+                },
+                {
+                  "group": "left",
+                  "id": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
+                }
+              ]
+            },
+            "id": "0035e8f1-93aa-4b92-82b9-ba91f7dd8e14",
+            "zIndex": 18,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Bramka \npłatnicza",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1366,
+              "y": 180
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Bank\n(autoryzacja\npłatności)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dcfc1a1f-c89a-47e7-b983-0d30300cbe23"
+                },
+                {
+                  "group": "right",
+                  "id": "5fe4e609-e6c8-4bd6-9719-1cc46bd8ccc6"
+                },
+                {
+                  "group": "bottom",
+                  "id": "89c3570f-c16c-4711-aa6c-d04ce9aedb30"
+                },
+                {
+                  "group": "left",
+                  "id": "97db6e53-4a11-4aeb-a022-37142c94d1e7"
+                }
+              ]
+            },
+            "id": "41dff78f-993a-4825-9551-662ef9fc6878",
+            "zIndex": 19,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Bank\n(autoryzacja\npłatności)",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
           }
         ]
       }
